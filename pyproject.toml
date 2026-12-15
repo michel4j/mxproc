@@ -32,7 +32,6 @@ requires-python = ">=3.10,<4.0"
 [project.urls]
 Homepage = "https://github.com/michel4j/mxproc"
 Issues = "https://github.com/michel4j/mxproc/issues"
-version = "0.0.0"
 
 [project.scripts]
 "auto.init" = "mxproc.scripts:auto_init"

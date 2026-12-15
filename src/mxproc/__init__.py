@@ -420,6 +420,7 @@ class Analysis(ABC):
                     results = step_method()
                 except CommandFailed as err:
                     logger.error(f'Failed at {current_step.slug}: {err}. Aborting!')
+                    logger.exception(err)
                     exit_code = 1
                     break
                 else:
